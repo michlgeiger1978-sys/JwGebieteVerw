@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Gebietsverwaltung</title>
+<meta name="claude:search" content="Startseite der Gebietsverwaltung Rüsselsheim: Auswahl zwischen der Admin-App für den Gruppenaufseher und der Verkündiger-App. Zwei getrennte Apps, die per QR-Code zusammenarbeiten.">
+<meta name="theme-color" content="#1f4a4f">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+:root{color-scheme:light dark;--bg:#1f4a4f;--ink:#fff}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:#1f4a4f;color:#fff;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;display:flex;flex-direction:column;padding:calc(28px + env(safe-area-inset-top)) 20px calc(24px + env(safe-area-inset-bottom))}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+main{max-width:520px;width:100%;margin:0 auto}
+.k{opacity:.8;font-weight:600;margin:0}
+h1{font-size:40px;line-height:1.05;margin:6px 0 10px}
+p{margin:0 0 22px;opacity:.9}
+a.app{display:flex;align-items:center;gap:16px;background:#fff;color:#16181b;text-decoration:none;border-radius:20px;padding:14px;margin:0 0 14px;min-height:96px}
+a.app img{width:72px;height:72px;border-radius:16px;flex:none}
+a.app b{display:block;font-size:20px}
+a.app span{font-size:14px;color:#4a5558}
+a.app:focus-visible{outline:4px solid #e3a21a;outline-offset:3px}
+small{display:block;opacity:.75;margin-top:18px;font-size:13px}
+</style>
+</head>
+<body>
+<main>
+<p class="k">Gebietsverwaltung</p>
+<h1>Welche App brauchst du?</h1>
+<p>Öffne deine App und füge sie zum Home-Bildschirm hinzu. Beide arbeiten per QR-Code zusammen – ganz ohne Internet.</p>
+<a class="app" href="verkuendiger.html"><img src="icon-192.png" alt=""><div><b>Verkündiger-App</b><span>Gebiete empfangen, Karte ansehen, Häuser abhaken, zurückgeben</span></div></a>
+<a class="app" href="admin.html"><img src="icon-admin-192.png" alt=""><div><b>Admin-App</b><span>Für Gruppenaufseher und Gebietsdiener – mit Admin-Code</span></div></a>
+<small>Tipp: iPhone – im Safari auf Teilen → „Zum Home-Bildschirm“. Android – im Chrome-Menü → „App installieren“.</small>
+</main>
+<script>{if('serviceWorker' in navigator&&self===top){try{navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}}}</script>
+</body>
+</html>
